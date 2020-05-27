@@ -59,7 +59,9 @@ DnD5CharlistI) основано на графическом интерфейсе
 
 3.  Автоматическое вычисление бонуса характеристик по значениям характеристик,
     исходя из таблиц, приведённых в оригинальной документации к игре (см. 2
-    [Ability score dependent table](#ability-score-dependent-table), см. 3 [Ability score point cost](#ability-score-point-cost)) и формулы <img src="https://tex.s2cms.ru/svg/%5Ctext%7Bmodificator%7D%20%3D%20%5Ctext%7Bfloor%7D((ch%5Ctext%7Baracteristic%7D%5C%20%5C%2010)%2F2))" alt="\text{modificator} = \text{floor}((ch\text{aracteristic}\ \ 10)/2))" />
+    [Ability score dependent table](#ability-score-dependent-table), см. 3 [Ability score point cost](#ability-score-point-cost)) и формулы:
+
+    <img src="https://tex.s2cms.ru/svg/%5Ctext%7Bmodificator%7D%20%3D%20%5Ctext%7Bfloor%7D((ch%5Ctext%7Baracteristic%7D%5C%20%5C%2010)%2F2))" alt="\text{modificator} = \text{floor}((ch\text{aracteristic}\ \ 10)/2))" />
 
 4.  Вычисление уровня персонажа по вводимому опыту, исходя из таблицы,
     представленной в оригинальной документации к игре (см. 4 [Experience
