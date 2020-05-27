@@ -1,7 +1,7 @@
-**Общие сведения**
+<a name="general"></a> **Общие сведения**
 =======================
 
-## **Используемые сокращения и термины**
+## <a name="terms"></a> **Используемые сокращения и термины**
 
 -   Qt - кроссплатформенный фреймворк для разработки программного обеспечения и
     интерфейсов.
@@ -10,12 +10,12 @@
 
 -   Персонаж – вымышленный герой игры.
 
--   Лист персонажа ([character sheet](https://github.com/MangriMen/DnD5CharlistI/wiki/Specification/#original-dd-5e-character-sheet)) – лист, содержащий в себе поля,
+-   Лист персонажа ([character sheet](#original-dd-5e-character-sheet)) – лист, содержащий в себе поля,
     характеризующие персонажа игры.
 
 -   JSON - текстовый формат обмена данными.
 
-## Базовая информация
+## <a name="basic"></a> Базовая информация
 
 "Interactive digital character list for «Dungeons and Dragons»" (сокращённо –
 DnD5CharlistI) основано на графическом интерфейсе Qt.
@@ -24,16 +24,16 @@ DnD5CharlistI) основано на графическом интерфейсе
 
 -   JSON объекты в файлах с расширением “.json”
 
-## **Назначение и цели создания**
+## <a name="reasons&aims"></a> **Назначение и цели создания**
 
-### **Цель**
+### <a name="aims"></a> **Цель**
 
 Создание цифрового аналога бумажной версии листа персонажа - удобную в
 использовании программу для сведения к минимуму бумажной работы с технической
 документацией оригинальной игры, совмещающую в себе функции справочника и
 интерактивной таблицы.
 
-### **Основания для разработки**
+### <a name="reasons"></a> **Основания для разработки**
 
 Являясь активными игроками в настольную игру D&D было получено достаточно опыта,
 чтобы сделать для себя вывод: бумажная версия листа персонажа нам оказалась не
@@ -47,7 +47,7 @@ DnD5CharlistI) основано на графическом интерфейсе
 2.  Оригинальный лист персонажа имеет физическую форму, что создаёт некоторые
     трудности при его транспортировке и хранении.
 
-**Функции**
+<a name="functions"></a> **Функции**
 =======================
 
 1.  Окно генерации персонажа с возможностью выбора “расы”, “класса”,
@@ -59,16 +59,16 @@ DnD5CharlistI) основано на графическом интерфейсе
 
 3.  Автоматическое вычисление бонуса характеристик по значениям характеристик,
     исходя из таблиц, приведённых в оригинальной документации к игре (см. 2
-    [Ability score dependent table](https://github.com/MangriMen/DnD5CharlistI/wiki/Specification/#ability-score-dependent-table), см. 3 [Ability score point cost](https://github.com/MangriMen/DnD5CharlistI/wiki/Specification/#ability-score-point-cost)) и формулы <img src="https://tex.s2cms.ru/svg/%5Ctext%7Bmodificator%7D%20%3D%20%5Ctext%7Bfloor%7D((ch%5Ctext%7Baracteristic%7D%5C%20%5C%2010)%2F2))" alt="\text{modificator} = \text{floor}((ch\text{aracteristic}\ \ 10)/2))" />
+    [Ability score dependent table](#ability-score-dependent-table), см. 3 [Ability score point cost](#ability-score-point-cost)) и формулы <img src="https://tex.s2cms.ru/svg/%5Ctext%7Bmodificator%7D%20%3D%20%5Ctext%7Bfloor%7D((ch%5Ctext%7Baracteristic%7D%5C%20%5C%2010)%2F2))" alt="\text{modificator} = \text{floor}((ch\text{aracteristic}\ \ 10)/2))" />
 
 4.  Вычисление уровня персонажа по вводимому опыту, исходя из таблицы,
     представленной в оригинальной документации к игре (см. 4 [Experience
-    dependent table](https://github.com/MangriMen/DnD5CharlistI/wiki/Specification/#experience-dependent-table)).
+    dependent table](#experience-dependent-table)).
 
     4.1.  Прямая зависимость поля “maxHitDice” (максимальное количество кубов
         здоровья) от значения уровня.
 
-**Пользовательский интерфейс**
+<a name="gui"></a> **Пользовательский интерфейс**
 =======================
 
 Интерфейс приложения является интерактивным и построен на графической библиотеке
@@ -88,12 +88,12 @@ QT.
 
 -   Всплывающие окна
 
-Макет (см. 5 *Model*)
+Макет (см. 5 [Model](#model_anch))
 
-**Условия эксплуатации**
+<a name="conditions"></a> **Условия эксплуатации**
 =======================
 
-## **Операционные системы**
+<a name="os"></a> ## **Операционные системы**
 
 -   Windows (версией выше Windows XP)
 
@@ -105,7 +105,7 @@ QT.
 
 -   IOS – нет возможности тестирования
 
-**Стадии разработки**
+<a name="stages"></a> **Стадии разработки**
 =======================
 
 -   Проектирование необходимых функций
@@ -120,7 +120,7 @@ QT.
 
 -   Эксплуатация
 
-**Приложение**
+<a name="attachments"></a> **Приложение**
 =======================
 ### Original D&D 5e character sheet
 ***
@@ -138,6 +138,6 @@ QT.
 ***
 ![Experience dependent table](https://i.ibb.co/QDZhRv1/Experience-dependent-table.png)
 
-### Model(Устаревшая репрезентация с использованием языка)
+<a name="model_anch"></a> **Model (Устаревшая репрезентация с использованием языка разработчиков)**
 ***
 ![Model](https://i.ibb.co/L6CgQyL/Model.png)
