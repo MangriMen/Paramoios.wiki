@@ -88,12 +88,12 @@ QT.
 
 -   Всплывающие окна
 
-Макет (см. 5 [Model](#model_anch))
+Макет (см. 5 [Model](#model))
 
 <a name="conditions"></a> **Условия эксплуатации**
 =======================
 
-<a name="os"></a> ## **Операционные системы**
+## <a name="os"></a> **Операционные системы**
 
 -   Windows (версией выше Windows XP)
 
@@ -138,6 +138,6 @@ QT.
 ***
 ![Experience dependent table](https://i.ibb.co/QDZhRv1/Experience-dependent-table.png)
 
-<a name="model_anch"></a> **Model (Устаревшая репрезентация с использованием языка разработчиков)**
+### <a name="model"></a> **Model (Устаревшая репрезентация с использованием языка разработчиков)**
 ***
 ![Model](https://i.ibb.co/L6CgQyL/Model.png)
